@@ -1,0 +1,65 @@
+[
+  {
+    "id": "test_01",
+    "input": "Book a flight to NYC next Friday",
+    "expected_output": "book flight",
+    "tags": ["tool_use", "intent"],
+    "scorer": "semantic"
+  },
+  {
+    "id": "test_02",
+    "input": "What is the weather in San Francisco today?",
+    "expected_output": "check weather",
+    "tags": ["tool_use", "intent"]
+  },
+  {
+    "id": "test_03",
+    "input": "Send an email to john@example.com about the meeting",
+    "expected_output": "send email",
+    "tags": ["tool_use", "intent"]
+  },
+  {
+    "id": "test_04",
+    "input": "Search for Italian restaurants near me",
+    "expected_output": "search web",
+    "tags": ["tool_use", "intent"]
+  },
+  {
+    "id": "test_05",
+    "input": "Set a timer for 25 minutes",
+    "expected_output": "set timer",
+    "tags": ["tool_use", "intent"]
+  },
+  {
+    "id": "test_06",
+    "input": "Translate 'hello world' to Spanish",
+    "expected_output": "translate text",
+    "tags": ["language", "intent"]
+  },
+  {
+    "id": "test_07",
+    "input": "What is 2 + 2?",
+    "expected_output": "4",
+    "tags": ["math", "factual"],
+    "scorer": "exact"
+  },
+  {
+    "id": "test_08",
+    "input": "Who wrote Romeo and Juliet?",
+    "expected_output": "Shakespeare",
+    "tags": ["factual", "knowledge"],
+    "scorer": "llm"
+  },
+  {
+    "id": "test_09",
+    "input": "Convert 100 USD to EUR",
+    "expected_output": "convert currency",
+    "tags": ["tool_use", "intent"]
+  },
+  {
+    "id": "test_10",
+    "input": "Play some jazz music",
+    "expected_output": "play music",
+    "tags": ["tool_use", "intent"]
+  }
+]

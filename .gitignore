@@ -1,0 +1,14 @@
+results/
+__pycache__/
+*.pyc
+*.pyo
+*.egg-info/
+dist/
+build/
+.venv/
+venv/
+.env
+*.egg
+.pytest_cache/
+docs/superpowers/
+CLAUDE.md
